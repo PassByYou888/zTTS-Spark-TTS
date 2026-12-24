@@ -95,6 +95,18 @@ $env:TTS_LF_PYTHON = '<Python310+>\python.exe'
 - Model weights, virtual environments and the LingoFuse native DLLs are not stored in Git.
 - **License limit:** Spark-TTS weights are CC-BY-NC-SA-4.0 — non-commercial use only.
 
+## Lazarus GUI demos (5)
+
+Besides the CLI self-test, this repository ships five Lazarus + FPC (LCL) native Windows GUI demos, all using the same LingoFuse `ipc:tts` protocol:
+
+- `_1625_ZTTS_Spark-TTS_Studio` (Speaker Studio): Single-sentence voice workbench: type text, choose a voice, drag the speed slider, then synthesize, play the WAV, or open the output folder.
+- `_1626_ZTTS_Spark-TTS_Presets` (Preset Generator): Six built-in dubbing scenes (Product Launch, Tech News, Bedtime Story, Short Video Hook, Customer Greeting, Teaching Snippet); switching a scene fills editable copy and generates in one click.
+- `_1627_ZTTS_Spark-TTS_Batch` (Batch Reader): Multi-line batch synthesis: each line becomes its own WAV; queue and log update live on the right.
+- `_1628_ZTTS_Spark-TTS_Voices` (Voice Preview Room): Lists all voices exposed by the engine (default marked) and previews each voice with details.
+- `_1629_ZTTS_Spark-TTS_Diag` (Service Diagnostics): Eight end-to-end checks against the repository LingoFuse service (service_ready, client_connect, ping, tts_info, engine_present, list_voices, synth_roundtrip, engine_ready).
+
+Every form is a real `.lfm` design file paired with `.pas` event/business code (no batch creation of standard controls in code), body text >= 12pt, and purpose plus click path are printed at the top of each window. Each program supports `--auto` and `--shot`. See `demos/pascal/README.md` for click paths, run/build commands and `demos/pascal/LEDGER.md` for the id ledger.
+
 ## License
 
 Own code and documentation: Apache-2.0 (`LICENSE`). Engine source keeps its own license (CC-BY-NC-SA-4.0); see `LICENSES/` and `THIRD_PARTY_NOTICES.md`.
