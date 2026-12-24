@@ -1,0 +1,46 @@
+{
+  "app": "TTS",
+  "endpoint": "ipc:tts",
+  "data_root": "",
+  "out_dir": "${TTS_LAB_ROOT}/out",
+  "log_dir": "${TTS_LAB_ROOT}/logs",
+  "default_engine": "spark-tts",
+  "max_text_chars": 2000,
+  "worker_start_timeout_s": 240,
+  "worker_call_timeout_s": 300,
+  "engines": {
+    "spark-tts": {
+      "title": "Spark-TTS-0.5B (SparkAudio, Qwen2.5 backbone)",
+      "upstream": "https://github.com/SparkAudio/Spark-TTS",
+      "license": "CC-BY-NC-SA-4.0",
+      "adapter": "sparktts",
+      "enabled": true,
+      "python": "${TTS_LAB_ROOT}/envs/sparktts/Scripts/python.exe",
+      "repo_dir": "${TTS_LAB_ROOT}/repos/Spark-TTS",
+      "model_dir": "${TTS_LAB_ROOT}/models/spark-tts",
+      "required_files": [
+        "LLM/model.safetensors",
+        "BiCodec/model.safetensors",
+        "wav2vec2-large-xlsr-53/pytorch_model.bin"
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "notes": "Standalone deployment passed service selftest and LingoFuse integration test (2026-12-22)",
+      "device": "cuda",
+      "default_voice": "female",
+      "voices": [
+        {
+          "id": "female",
+          "name": "Female"
+        },
+        {
+          "id": "male",
+          "name": "Male"
+        }
+      ],
+      "call_timeout_s": 600
+    }
+  }
+}
