@@ -1,0 +1,13 @@
+demo exe dir: <repo>\demos\pascal\Binary
+service config: python=<python> script=<repo>\tts_lf_service.py
+service search: script found: <repo>\tts_lf_service.py | python from TTS_LF_PYTHON: <python>
+[PASS] service_ready - TTS service ready: zTTS-Spark-TTS 0.1.0  app=TTS  default=spark-tts  engines=1  ready=0  synth=0  fail=0
+[PASS] client_connect - endpoint=ipc:tts
+[PASS] info - zTTS-Spark-TTS 0.1.0  app=TTS  default=spark-tts  engines=1  ready=0  synth=0  fail=0
+[PASS] list_engines - count=1 default=spark-tts spark-tts=stopped
+[PASS] list_voices_spark-tts - count=2 default=female
+[PASS] synth_spark-tts - [spark-tts voice=female] out\pascal_spark-tts_demo.wav  8.66s @16000Hz  synth=34.17s rtf=3.94  file=277164B
+[PASS] error_unknown_engine - code=UNKNOWN_ENGINE msg=unknown engine 'no_such_engine' (known: spark-tts)
+[PASS] error_empty_text - code=TEXT_EMPTY msg=params.text must be a non-empty string
+[PASS] workers_ready - spark-tts=ready ready_total=1
+[PASS] service_stopped - service stopped
