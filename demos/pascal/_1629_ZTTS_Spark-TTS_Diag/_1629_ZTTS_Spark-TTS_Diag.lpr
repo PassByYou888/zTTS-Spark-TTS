@@ -1,5 +1,5 @@
 program _1629_ZTTS_SparkTTS_Diag;
-{ _1629_ZTTS_SparkTTS_Diag - zTTS-Spark-TTS Diagnostics (Lazarus + FPC + LCL).
+{ _1629_ZTTS_SparkTTS_Diag - zTTS-Spark-TTS Diag (Lazarus + FPC + LCL).
   UI is defined in the paired .lfm design file; this program only boots it.
   Command line: --auto  --endpoint=ipc:tts  --shot=<png path> }
 {$mode objfpc}{$H+}
@@ -17,7 +17,7 @@ begin
   RequireDerivedFormResource := True;
   Application.Scaled := True;
   Application.Initialize;
-  Application.Title := 'zTTS-Spark-TTS Diagnostics';
+  Application.Title := 'Spark Podcast Lab - Studio Health';
   Application.CreateForm(TZTTSDiagForm, ZTTSDiagForm);
   Application.Run;
   ExitCode := GDemoExitCode;

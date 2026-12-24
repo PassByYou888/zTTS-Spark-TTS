@@ -12,7 +12,7 @@ interface
 uses
   SysUtils, Classes, Controls, Forms, StdCtrls, ExtCtrls, ComCtrls, Graphics, Dialogs,
   Z.Core, Z.PascalStrings, Z.UPascalStrings,
-  TTS.Types, TTS.Client, TTS.Service.Manager, TTSDemo.Kit, TTSGui.Core;
+  TTS.Types, TTS.Client, TTS.Service.Manager, TTSDemo.Kit, TTSGui.Core, TTSGui.Theme;
 
 var
   GDemoExitCode: Integer = 1;
@@ -20,6 +20,7 @@ var
 type
   TZTTSStudioForm = class(TForm)
     PnlHeader: TPanel;
+    PaintBoxHeader: TPaintBox;
     LblTitle: TLabel;
     LblBadge: TLabel;
     LblPurpose: TLabel;
@@ -80,6 +81,7 @@ type
     procedure BtnFolderClick(Sender: TObject);
     procedure TrkSpeedChange(Sender: TObject);
     procedure CmbVoiceChange(Sender: TObject);
+    procedure PaintBoxHeaderPaint(Sender: TObject);
     private
     procedure InitService;
     procedure FillVoices(C: TTTSClient);
@@ -100,13 +102,13 @@ implementation
 
 const
   CEngineId = 'spark-tts';
-  CEngineTitle = 'Spark-TTS-0.5B (SparkAudio, Qwen2.5 backbone)';
+  CEngineTitle = 'Spark-TTS';
   CRepoName = 'zTTS-Spark-TTS';
   CEngineShort = 'Spark-TTS';
   CSamples: array[0..2] of string = (
-    'Hello from Spark-TTS. This standalone demo speaks through the same LingoFuse protocol.',
-    'Turn ideas into voice, and give every word a little warmth.',
-    'The quick brown fox jumps over the lazy dog while the studio stays quiet.');
+      'Welcome back to the Spark Podcast Lab. I am your host, and today we have a great story.',
+      '欢迎收听本期播客，接下来我们用三分钟聊清楚一个有趣的问题。',
+      'Here is the idea worth sharing today: small habits can create a surprising amount of momentum.');
 
 procedure TZTTSStudioForm.FormCreate(Sender: TObject);
 begin
@@ -151,7 +153,7 @@ begin
     FreeAndNil(FWorker);
   if FVoiceIds <> nil then
     FreeAndNil(FVoiceIds);
-  if FManager <> nil then
+  if (FManager <> nil) and (GetEnvironmentVariable('TTSGUI_KEEP_SERVICE') <> '1') then
     begin
       DisposeObject(FManager);
       FManager := nil;
@@ -171,9 +173,9 @@ procedure TZTTSStudioForm.SetStatus(const S: string; AOk: Boolean);
 begin
   LblStatus.Caption := S;
   if AOk then
-    LblStatus.Font.Color := clGreen
+    LblStatus.Font.Color := 4891414
   else
-    LblStatus.Font.Color := clRed;
+    LblStatus.Font.Color := 2500316;
   AddLog(S);
 end;
 
@@ -232,7 +234,7 @@ var
   msg: string;
 begin
   LblStatus.Caption := '正在查找或启动 ' + CRepoName + ' 服务...';
-  LblStatus.Font.Color := clNavy;
+  LblStatus.Font.Color := 3886598;
   if not TTSEnsureService(GuiExeDir, FEndpoint, FManager, FServiceMsg) then
     begin
       FServiceReady := False;
@@ -343,7 +345,7 @@ begin
         '时长: ' + FormatFloat('0.00', FLastResult.DurationS) + ' s' + #13#10 +
         '采样率: ' + IntToStr(FLastResult.SampleRate) + ' Hz' + #13#10 +
         '合成耗时: ' + FormatFloat('0.00', FLastResult.SynthS) + ' s  RTF=' + FormatFloat('0.00', FLastResult.Rtf) + #13#10 +
-        '文件: ' + FLastPath + ' (' + IntToStr(FLastResult.FileBytes) + ' B)';
+        '文件: ' + ExtractFileName(FLastPath) + ' (' + IntToStr(FLastResult.FileBytes) + ' B)';
     end
   else
     begin
@@ -467,9 +469,9 @@ begin
   if FLastPath = '' then
     SetStatus('还没有可播放的 WAV。', False)
   else if PlayWav(FLastPath) then
-    AddLog('playing ' + FLastPath)
+    AddLog('playing ' + ExtractFileName(FLastPath))
   else
-    SetStatus('播放失败：' + FLastPath, False);
+    SetStatus('播放失败：' + ExtractFileName(FLastPath), False);
 end;
 
 procedure TZTTSStudioForm.BtnFolderClick(Sender: TObject);
@@ -491,6 +493,12 @@ procedure TZTTSStudioForm.CmbVoiceChange(Sender: TObject);
 begin
   if FVoices.Ok and (CmbVoice.ItemIndex >= 0) then
     LblStatus.Caption := '已选择音色：' + CurrentVoiceLabel;
+end;
+
+
+procedure TZTTSStudioForm.PaintBoxHeaderPaint(Sender: TObject);
+begin
+  PaintTSHeader(PaintBoxHeader, C32(6, 95, 70), C32(4, 120, 87), C32(250, 204, 21), 0);
 end;
 
 end.

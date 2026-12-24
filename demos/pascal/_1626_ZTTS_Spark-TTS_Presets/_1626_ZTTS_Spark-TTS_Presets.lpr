@@ -1,5 +1,5 @@
 program _1626_ZTTS_SparkTTS_Presets;
-{ _1626_ZTTS_SparkTTS_Presets - zTTS-Spark-TTS Preset Generator (Lazarus + FPC + LCL).
+{ _1626_ZTTS_SparkTTS_Presets - zTTS-Spark-TTS Presets (Lazarus + FPC + LCL).
   UI is defined in the paired .lfm design file; this program only boots it.
   Command line: --auto  --endpoint=ipc:tts  --shot=<png path> }
 {$mode objfpc}{$H+}
@@ -17,7 +17,7 @@ begin
   RequireDerivedFormResource := True;
   Application.Scaled := True;
   Application.Initialize;
-  Application.Title := 'zTTS-Spark-TTS Preset Generator';
+  Application.Title := 'Spark Podcast Lab - Episode Cards';
   Application.CreateForm(TZTTSPresetsForm, ZTTSPresetsForm);
   Application.Run;
   ExitCode := GDemoExitCode;
