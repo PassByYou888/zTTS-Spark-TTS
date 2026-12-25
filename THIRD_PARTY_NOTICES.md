@@ -20,7 +20,7 @@ Original code and documentation in zTTS-Spark-TTS (`tts_lf_service.py`, `src/tts
 ## 3. Third-party runtime dependencies (not distributed)
 
 - PyTorch 2.6.0 / torchaudio 2.6.0 (BSD-3-Clause, https://github.com/pytorch/pytorch ) and the packages pinned in `requirements/engine-spark-tts-py311.txt`; each stays under its own license.
-- Python, Lazarus/FPC and the Z core library follow their respective upstream licenses; this repository does not distribute Z source code or the FPC compiler.
+- Python, Lazarus/FPC and the Z core library follow their respective upstream licenses; the complete Z core source copy is bundled in demos\pascal\zcore; this repository does not distribute the FPC compiler.
 
 ## 4. Notes
 
