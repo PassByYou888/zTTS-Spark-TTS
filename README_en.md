@@ -1,5 +1,9 @@
 # zTTS-Spark-TTS — Spark-TTS-0.5B (SparkAudio, Qwen2.5 backbone) single-backend TTS service over LingoFuse
 
+> **Z-series open-source navigation**: this project is part of the Z-series open-source ecosystem. Project entry [zpascal.net/capabilities.html?cat=voice](https://zpascal.net/capabilities.html?cat=voice) · Capability and download overview [zpascal.net](https://zpascal.net/) · Desktop workbench [Z-Studio](https://zpascal.net/zstudio.html) · GitHub [@PassByYou888](https://github.com/PassByYou888) · Feedback [Issues](https://github.com/PassByYou888/zTTS-Spark-TTS/issues)
+
+> Chinese version: [README.md](README.md) | English version: [README_en.md](README_en.md)
+
 `zTTS-Spark-TTS` is the sixth project in the zTTS series — the stand-alone, single-backend project for **Spark-TTS-0.5B (SparkAudio, Qwen2.5 backbone)** (CC-BY-NC-SA-4.0), exposed through the same LingoFuse contract as every other zTTS project: App `TTS`, endpoint `ipc:tts`, protocol version 1, eight JSON APIs.
 
 It was split out of the multi-engine `TTS-LF` bundle so that one backend = one repository: one engine source tree, one worker virtual environment, one model set, one downloader, and one native client. The original `TTS-LF` repository is unchanged; this project is the stripped-out single-backend form.
@@ -120,7 +124,6 @@ Own code and documentation: Apache-2.0 (`LICENSE`). Engine source keeps its own 
 - ModelScope models: https://www.modelscope.cn/models/PassByYou888/tts-lf-spark-tts
 - Multi-engine bundle (unchanged): https://github.com/PassByYou888/TTS-LF (mirror: https://gitee.com/passbyyou888/TTS-LF)
 - Repository: https://github.com/PassByYou888/zTTS-Spark-TTS (mirror: https://gitee.com/passbyyou888/zTTS-Spark-TTS)
-
 
 ---
 
