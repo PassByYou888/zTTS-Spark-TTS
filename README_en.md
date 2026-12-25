@@ -99,14 +99,14 @@ $env:TTS_LF_PYTHON = '<Python310+>\python.exe'
 
 Besides the CLI self-test, this repository ships eight Lazarus + FPC (LCL) native Windows GUI demos under the **Spark Podcast Lab** theme, all using the same LingoFuse `TTS` / `ipc:tts` endpoint:
 
-- `_1625_ZTTS_Spark-TTS_Studio` (Podcast Desk / 播客录制台): Single-sentence voice workbench
-- `_1626_ZTTS_Spark-TTS_Presets` (Episode Cards / 节目片头卡): Scene preset deck
-- `_1627_ZTTS_Spark-TTS_Batch` (Episode Queue / 播单批量台): Batch reading queue
-- `_1628_ZTTS_Spark-TTS_Voices` (Host Booth / 主持人工位): Voice audition room
-- `_1629_ZTTS_Spark-TTS_Diag` (Studio Health / 播客体检台): Engine health station
-- `_1655_ZTTS_Spark-TTS_PhrasePad` (Podcast Phraseboard / 节目口播板): Phrase palette
-- `_1656_ZTTS_Spark-TTS_Teleprompter` (Podcast Prompter / 播客提词器): Cue prompter
-- `_1657_ZTTS_Spark-TTS_ScriptMaker` (Episode Script Maker / 节目稿工坊): Script builder
+- `_1625_ZTTS_Spark-TTS_Studio` (Podcast Desk): Single-sentence voice workbench
+- `_1626_ZTTS_Spark-TTS_Presets` (Episode Cards): Scene preset deck
+- `_1627_ZTTS_Spark-TTS_Batch` (Episode Queue): Batch reading queue
+- `_1628_ZTTS_Spark-TTS_Voices` (Host Booth): Voice audition room
+- `_1629_ZTTS_Spark-TTS_Diag` (Studio Health): Engine health station
+- `_1655_ZTTS_Spark-TTS_PhrasePad` (Podcast Phraseboard): Phrase palette
+- `_1656_ZTTS_Spark-TTS_Teleprompter` (Podcast Prompter): Cue prompter
+- `_1657_ZTTS_Spark-TTS_ScriptMaker` (Episode Script Maker): Script builder
 
 Every form is a real `.lfm` design file paired with `.pas` event/business code (no batch creation of standard controls in code), body text >= 12pt, and purpose plus click path are printed at the top of each window. Each program supports `--auto` and `--shot`. See `demos/pascal/README.md` for click paths, run/build commands and `demos/pascal/LEDGER.md` for the id ledger.
 
