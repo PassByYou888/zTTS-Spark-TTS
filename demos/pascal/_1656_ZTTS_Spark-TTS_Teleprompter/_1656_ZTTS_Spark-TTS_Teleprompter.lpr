@@ -10,6 +10,7 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, ZTTSTeleprompter.Form;
+{$R *.res}
 
 var
   ZTTSTeleprompterForm: TZTTSTeleprompterForm;

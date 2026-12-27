@@ -13,6 +13,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   Font.Style = []
   Position = poScreenCenter
@@ -48,6 +49,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
       Caption = 'Spark Podcast Lab  ·  节目口播板 / Podcast Phraseboard'
       Font.Color = 16121324
       Font.Height = -28
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -63,6 +65,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
       Caption = 'SPARK-TTS  ·  LingoFuse ipc:tts'
       Font.Color = 13693863
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -76,6 +79,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
       Caption = '【播客口语声线 · 让每期节目都有火花】用途：Spark Podcast Lab 台词积木板，把 spark-tts 常用短句做成一键拼接的词块台。点击路径：1. 点击句子按钮把词块追加到编辑区；2. 继续手改文案；3. 选音色与语速；4. 点击 [合成当前段落] 后播放。命令行 --auto 自动拼接两块示例并完成合成。'
       Font.Color = 15071953
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -112,6 +116,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Caption = '1. 点击词块，把台词拼进右侧编辑区'
         Font.Color = 3886598
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -125,6 +130,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Height = 54
         Caption = '开场'
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         TabOrder = 0
@@ -138,6 +144,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Height = 54
         Caption = '引入'
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         TabOrder = 1
@@ -151,6 +158,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Height = 54
         Caption = '追问'
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         TabOrder = 2
@@ -164,6 +172,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Height = 54
         Caption = '中文'
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         TabOrder = 3
@@ -177,6 +186,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Height = 54
         Caption = '广告'
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         TabOrder = 4
@@ -190,6 +200,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Height = 54
         Caption = '收尾'
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         TabOrder = 5
@@ -213,6 +224,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Caption = '提示：词块只负责拼接文本，点击后可以继续手动编辑。每次合成都会走同一个 LingoFuse ipc:tts 服务，界面不会重复创建任何运行时控件。'
         Font.Color = 6847807
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Transparent = True
@@ -238,6 +250,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Caption = '2. 当前段落（可继续编辑）'
         Font.Color = 3886598
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -251,6 +264,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Color = 16777215
         Font.Color = 2758415
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         ScrollBars = ssAutoVertical
@@ -265,6 +279,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Caption = '3. 音色'
         Font.Color = 3886598
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -278,6 +293,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Color = 16777215
         Font.Color = 2758415
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Style = csDropDownList
@@ -291,6 +307,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Caption = '4. 语速'
         Font.Color = 3886598
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -306,6 +323,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Caption = '1.00x'
         Font.Color = 611252
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Transparent = True
@@ -366,6 +384,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Caption = '正在准备服务...'
         Font.Color = 3886598
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Transparent = True
@@ -379,6 +398,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Caption = '5. 本次合成结果'
         Font.Color = 3886598
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -392,6 +412,7 @@ object ZTTSPhrasePadForm: TZTTSPhrasePadForm
         Color = 16777215
         Font.Color = 2758415
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         ReadOnly = True

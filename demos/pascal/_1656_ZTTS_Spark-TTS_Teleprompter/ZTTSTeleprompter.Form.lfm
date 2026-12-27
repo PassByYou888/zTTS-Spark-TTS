@@ -13,6 +13,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   Font.Style = []
   Position = poScreenCenter
@@ -48,6 +49,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
       Caption = 'Spark Podcast Lab  ·  播客提词器 / Podcast Prompter'
       Font.Color = 16121324
       Font.Height = -28
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -63,6 +65,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
       Caption = 'SPARK-TTS  ·  LingoFuse ipc:tts'
       Font.Color = 13693863
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -76,6 +79,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
       Caption = '【播客口语声线 · 让每期节目都有火花】用途：Spark Podcast Lab 大字提词器，用高对比大字找到播音节奏，再交给 spark-tts 配音。点击路径：1. 左侧调整提词文本并查看字数与预计时长；2. 选音色与语速；3. 点击 [提示并合成]；4. 点击 [播放结果] 跟读比对。命令行 --auto 自动载入例稿并合成。'
       Font.Color = 15071953
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -112,6 +116,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
         Caption = '1. 提词正文（大字模式，可直接修改）'
         Font.Color = 3886598
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -125,6 +130,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
         Color = 16777215
         Font.Color = 2758415
         Font.Height = -36
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -141,6 +147,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
         Caption = '字数 0 · 行数 0 · 预计朗读 0.0 s'
         Font.Color = 611252
         Font.Height = -18
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -155,6 +162,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
         Caption = '提示：大字区域用于跟读练习；右侧 [提示并合成] 会把当前提词正文交给单引擎 LingoFuse 服务。预计朗读时长按 5 字符/秒并随语速滑块实时变化，方便播音前估算节奏。'
         Font.Color = 6847807
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Transparent = True
@@ -180,6 +188,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
         Caption = '2. 播音控制台'
         Font.Color = 3886598
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -193,6 +202,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
         Caption = '音色'
         Font.Color = 3886598
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -206,6 +216,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
         Color = 16777215
         Font.Color = 2758415
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Style = csDropDownList
@@ -219,6 +230,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
         Caption = '语速'
         Font.Color = 3886598
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -234,6 +246,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
         Caption = '1.00x'
         Font.Color = 611252
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Transparent = True
@@ -294,6 +307,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
         Caption = '正在准备服务...'
         Font.Color = 3886598
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Transparent = True
@@ -307,6 +321,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
         Caption = '3. 本次结果'
         Font.Color = 3886598
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -320,6 +335,7 @@ object ZTTSTeleprompterForm: TZTTSTeleprompterForm
         Color = 16777215
         Font.Color = 2758415
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         ReadOnly = True
